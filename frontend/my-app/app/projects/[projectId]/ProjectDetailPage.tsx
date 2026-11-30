@@ -822,6 +822,10 @@ const [editTaskModal, setEditTaskModal] = useState(false);
 
 
 
+
+
+
+
       
 
       {aiTaskGeneratorOpen && project && (
