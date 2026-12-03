@@ -820,14 +820,6 @@ const [editTaskModal, setEditTaskModal] = useState(false);
         </div>
       )}
 
-
-
-
-
-
-
-      
-
       {aiTaskGeneratorOpen && project && (
         <AITaskGenerator
           project={project} teamId={teamId} employees={employees}
