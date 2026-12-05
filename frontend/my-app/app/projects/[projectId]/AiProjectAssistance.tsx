@@ -118,7 +118,6 @@ export default function AIProjectAssistant({
             <X />
           </button>
         </div>   
-             
         <div className={styles.messages} aria-live="polite">
             {messages.map((message, index) => ( // If true → apply userMessage styling. If false → apply aiMessage styling.
                 <div key={index} className={message.role === "user"? styles.userMessage: styles.aiMessage}>
@@ -131,6 +130,9 @@ export default function AIProjectAssistant({
                     <p>{message.content}</p>
                   )
                 }
+
+
+                
                 </div>
             ))}
 
