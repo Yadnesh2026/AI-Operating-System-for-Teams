@@ -130,11 +130,11 @@ export default function AIProjectAssistant({
                     <p>{message.content}</p>
                   )
                 }
-
-
-                
                 </div>
             ))}
+
+
+            
 
             {
               isLoading && (
