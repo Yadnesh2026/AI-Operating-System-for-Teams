@@ -828,6 +828,8 @@ const [editTaskModal, setEditTaskModal] = useState(false);
         />
       )}
 
+      
+
       {aiAssistantOpen && (
         <AIProjectAssistant onClose={() => setAiAssistantOpen(false)}
         teamId={teamId} projectId={projectId} />
