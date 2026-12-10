@@ -136,6 +136,9 @@ export default function AIProjectAssistant({
 
 
             
+
+
+            
             {
               isLoading && (
                 <div className={styles.aiMessage}>
