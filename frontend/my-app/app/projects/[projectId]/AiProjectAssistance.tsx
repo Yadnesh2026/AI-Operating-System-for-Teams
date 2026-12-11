@@ -132,11 +132,6 @@ export default function AIProjectAssistant({
                 }
                 </div>
             ))}
-            
-
-
-            
-
 
             
             {
