@@ -158,7 +158,6 @@ export default function AIProjectAssistant({
               }
             }}
           />
-
           <button type="button" aria-label="Send message" onClick={sendMessage}>
             <Send />
           </button>
