@@ -70,6 +70,9 @@ export default function AIProjectAssistant({
         { userQuestion: question },
       );
 
+
+      
+
       setMessages((currentMessages) => [
         ...currentMessages,
         { role: "assistant", content: response.data.showData },
