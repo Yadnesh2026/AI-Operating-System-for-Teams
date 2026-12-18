@@ -69,6 +69,11 @@ export default function AIProjectAssistant({
         `/ai/teams/${teamId}/projects/${projectId}/ask`,
         { userQuestion: question },
       );
+
+
+
+
+      
       setMessages((currentMessages) => [
         ...currentMessages,
         { role: "assistant", content: response.data.showData },
