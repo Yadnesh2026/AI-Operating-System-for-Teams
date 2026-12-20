@@ -62,8 +62,6 @@ export default function AIProjectAssistant({
       { role: "user", content: question },
     ]);
     setUserInput("");
-    
-
     try {
       setIsLoading(true)
       const response = await api.post<AskProjectResponse>( // This sends the question to your existing backend endpoint.
