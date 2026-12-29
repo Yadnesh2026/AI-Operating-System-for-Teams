@@ -63,6 +63,8 @@ export default function AIProjectAssistant({
     ]);
     setUserInput("");
 
+
+
     
     try {
       setIsLoading(true)
